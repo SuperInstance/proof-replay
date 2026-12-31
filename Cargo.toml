@@ -1,0 +1,21 @@
+[package]
+name = "proof-replay"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77"
+license = "MIT OR Apache-2.0"
+description = "Recompute a prolog-hdl SHA-256 derivation chain from a proof sidecar."
+readme = "README.md"
+repository = "https://github.com/SuperInstance/proof-replay"
+homepage = "https://github.com/SuperInstance/proof-replay"
+keywords = ["sha256", "proof", "prolog", "hdl"]
+categories = ["development-tools", "hardware-support"]
+
+[lib]
+name = "proof_replay"
+path = "src/lib.rs"
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"

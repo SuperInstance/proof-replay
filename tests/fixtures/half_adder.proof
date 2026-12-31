@@ -1,0 +1,11 @@
+step 1 rule half_adder goal half_adder(a, b, sum, carry) hash a3171fe04118517baddaaab0913662fc2728c73e256fc2f97a248cfa07dc18eb
+step 2 rule port_in goal port_in(a) hash 90705cac3174bfd41cc10beda78f89a7a6930ccd7cd39398ef94fda002af0bc7
+step 3 rule port goal port(a, input, 1) hash effbd4b59e5b3f453b5a1681009fda8969eabe85e8e9c826b9e97ec6bb017d7a
+step 4 rule port_in goal port_in(b) hash 97ae3a05ff530adaa104d4c4118dad225408767a31f8c4b986a5e1b5a1ca5cab
+step 5 rule port goal port(b, input, 1) hash 94cfb9add8f0a84c136cb87fa06570c89c170da11f187a1d3224670979d5e4f0
+step 6 rule port_out goal port_out(sum) hash 45154146146a01bb21852284f4616650b5c5f74f433fd55792d9f42003feb2dd
+step 7 rule port goal port(sum, output, 1) hash c7676e20e121fa1c2234a3d624533ab37d186d4396318e21191da6c772ef2dfa
+step 8 rule port_out goal port_out(carry) hash e367f3f771a547a77063f15468c080814a5876a989abb39c4f74d436730f5c93
+step 9 rule port goal port(carry, output, 1) hash af4f788b4e01298a5958c989d5a241bff89f02e6e2f21ac67529b9a4278ab23c
+step 10 rule gate goal gate(xor, a, b, sum) hash c81cbaf17aff6542d15e287a1bf614c4bf5eb1eb4dfd4cee88a1d8f3467cb154
+step 11 rule gate goal gate(and, a, b, carry) hash 52199d50d7b30e404e088c6c3de3270b26ae797d82830e28f2677bbb8ff5bb34

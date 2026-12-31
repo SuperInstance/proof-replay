@@ -1,0 +1,5 @@
+step 1 rule half_adder goal half_adder(a, b, sum, carry) hash a3171fe04118517baddaaab0913662fc2728c73e256fc2f97a248cfa07dc18eb
+step 2 rule port_in goal port_in(a) hash 90705cac3174bfd41cc10beda78f89a7a6930ccd7cd39398ef94fda002af0bc7
+step 3 rule port goal port(a, input, 1) hash effbd4b59e5b3f453b5a1681009fda8969eabe85e8e9c826b9e97ec6bb017d7a
+step 4 rule port_in goal port_in(b) hash 97ae3a05ff530adaa104d4c4118dad225408767a31f8c4b986a5e1b5a1ca5cab
+step 5 rule port goal port(b, input, 1) hash 94cfb9add8f0a84c136cb87fa06570c89c
