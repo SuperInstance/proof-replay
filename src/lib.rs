@@ -119,7 +119,11 @@ fn parse_step_line(line: &str) -> Result<Step, String> {
     if goal.is_empty() {
         return Err("goal is empty".into());
     }
-    if hash.len() != 64 || !hash.bytes().all(|byte| matches!(byte, b'0'..=b'9' | b'a'..=b'f')) {
+    if hash.len() != 64
+        || !hash
+            .bytes()
+            .all(|byte| matches!(byte, b'0'..=b'9' | b'a'..=b'f'))
+    {
         return Err(format!("hash {hash} is not 64 lowercase hex digits"));
     }
     Ok(Step {
