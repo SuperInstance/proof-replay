@@ -1,5 +1,7 @@
 # proof-replay
 
+[Source](https://github.com/SuperInstance/proof-replay) · [API docs](https://docs.rs/proof-replay) · [crates.io](https://crates.io/crates/proof-replay)
+
 `proof-replay` reads a `prolog-hdl` proof sidecar and recomputes each SHA-256 step. A matching tip means the stored hashes agree with the recorded `previous_hash|step|rule|goal` text. A proof hash is a derivation record. It is not a safety certificate.
 
 This crate does not compile Prolog, emit Verilog, run Icarus, or claim that a circuit is safe.
@@ -56,6 +58,11 @@ The battle tests replay the half-adder sidecar to the known tip, reject one flip
 2. On error, keep the named step or the empty/truncated reason. Do not invent a tip.
 3. Do not compile Prolog or emit Verilog from this crate.
 4. Read [docs/guide.md](docs/guide.md) for the hash input and [docs/agents.md](docs/agents.md) for the call contract.
+
+## Related crates
+
+- [`prolog-hdl`](https://crates.io/crates/prolog-hdl): writes the proof sidecar this crate replays
+- [`comb-check`](https://crates.io/crates/comb-check): refuses a loop in a netlist
 
 ## License
 

@@ -1,6 +1,6 @@
 [package]
 name = "proof-replay"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 rust-version = "1.77"
 license = "MIT OR Apache-2.0"
@@ -8,6 +8,7 @@ description = "Recompute a prolog-hdl SHA-256 derivation chain from a proof side
 readme = "README.md"
 repository = "https://github.com/SuperInstance/proof-replay"
 homepage = "https://github.com/SuperInstance/proof-replay"
+documentation = "https://docs.rs/proof-replay"
 keywords = ["sha256", "proof", "prolog", "hdl"]
 categories = ["development-tools", "hardware-support"]
 
