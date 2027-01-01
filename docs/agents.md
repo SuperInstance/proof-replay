@@ -32,6 +32,10 @@ On any error, return no tip. Do not repair the sidecar and retry as if it had ma
 - The crate does not compile Prolog, emit Verilog, run Icarus, or claim the circuit is safe.
 - A matching tip does not prove timing, safety, Icarus correctness, that flashed firmware matches the record, or that the original Prolog rules were the right circuit.
 
+## Does not prove
+
+A matching tip does not prove timing, safety, Icarus correctness, that flashed firmware matches the record, or that the original Prolog rules were the right circuit.
+
 ## Out of scope
 
 Prolog compilation, Verilog emission, Verilog lift, waveform facts, timing analysis, firmware comparison, and any claim that a matching tip is a safety certificate.
